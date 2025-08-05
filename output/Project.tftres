@@ -1,0 +1,20 @@
+<Resource>
+    <pages>
+        <page name="Screen0" id="0" />
+        <page name="Screen1" id="1" />
+        <page name="Screen2" id="2" />
+        <page name="Screen3" id="3" />
+    </pages>
+    <images>
+        <image id="0" url="d:\workspace\visualtft\project\images\下一页.png" effect_width="65" effect_height="52" />
+        <image id="1" url="d:\workspace\visualtft\project\images\白底.png" effect_width="149" effect_height="26" />
+        <image id="2" url="d:\workspace\visualtft\project\images\下滑箭头.png" effect_width="25" effect_height="28" />
+        <image id="3" url="d:\workspace\visualtft\project\images\按钮_选通_弹起.png" effect_width="44" effect_height="39" />
+        <image id="4" url="d:\workspace\visualtft\project\images\按钮_选通_按下.png" effect_width="44" effect_height="39" />
+        <image id="5" url="d:\workspace\visualtft\project\images\上一页.png" effect_width="65" effect_height="52" />
+        <image id="6" url="d:\workspace\visualtft\project\images\白底.png" effect_width="89" effect_height="46" />
+        <image id="7" url="d:\workspace\visualtft\project\images\按钮_选通_弹起.png" effect_width="40" effect_height="36" />
+        <image id="8" url="d:\workspace\visualtft\project\images\按钮_选通_按下.png" effect_width="40" effect_height="36" />
+    </images>
+    <waves />
+</Resource>
